@@ -1,1 +1,12 @@
-a
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sleepyhead.numera",
+      "sha256_cert_fingerprints": [
+        "67:3D:62:BD:FF:34:BD:82:EA:BD:25:27:A7:32:E5:48:C5:97:C1:08:00:2F:6C:64:B6:2C:D8:D3:70:D3:3B:1E"
+      ]
+    }
+  }
+]
